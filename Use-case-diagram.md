@@ -1,0 +1,1 @@
+![Use case diagram](https://raw.githubusercontent.com/rudky4/PA165---Liquor-bottles-registry/gh-pages/images/usecase-diagram.png)
