@@ -1,0 +1,1 @@
+![Class diagram](https://raw.githubusercontent.com/rudky4/PA165---Liquor-bottles-registry/gh-pages/images/class-diagram.png)
