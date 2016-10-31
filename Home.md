@@ -9,4 +9,4 @@ More at: https://rudky4.github.io/PA165---Liquor-bottles-registry/
 
 This project is build using maven.
 
-**Usege:** `mvn clean install`
+**Usage:** `mvn clean install`
